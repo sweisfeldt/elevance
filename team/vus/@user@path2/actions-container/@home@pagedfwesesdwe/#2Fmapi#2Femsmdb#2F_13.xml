@@ -1,26 +1,25 @@
 <http-page executeResourcesDynamically="false"
-    forceEncodingForDynamicResources="false"
-    name="/owa/s.weisfeldt%40tricentis.com/service.svc/s/GetAttachmentThumbnail_24"
+    forceEncodingForDynamicResources="false" name="/mapi/emsmdb/_13"
     playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/e75c58be-de49-440a-b8d0-f0ed43fedaf8.zip"
-    slaProfileEnabled="false" thinkTime="6"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/bedeb678-9440-4c57-bbb4-bf244b995642.zip"
+    slaProfileEnabled="false" thinkTime="0"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="e75c58be-de49-440a-b8d0-f0ed43fedaf8">
-    <embedded-action>7f9fddda-445a-4888-9152-01e53e0d7a46</embedded-action>
-    <screenshotFileDescription>recorded-screenshots/sc_bfee0cb8-3a2b-4580-a177-9410df7e6ced.jpg</screenshotFileDescription>
+    thinkTimeRangeStart="" uid="bedeb678-9440-4c57-bbb4-bf244b995642">
+    <embedded-action>44bd5afd-e95a-442a-b25a-bb2377f1d445</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_e9c02367-2cc7-4d04-83d6-a3bffa375b84.jpg</screenshotFileDescription>
 </http-page>
-<http-action actionType="1" contentType="image/x-icon"
+<http-action actionType="1" contentType="image/png"
     extractorInjectPathPolicy="2" extractorPathPolicy="1"
     followRedirects="false" generatedByClient="false"
     linkExtractorSeveralMatchOccurrence="1"
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
-    method="GET" name="/101/images/tosca.ico"
-    path="/101/images/tosca.ico" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/e75c58be-de49-440a-b8d0-f0ed43fedaf8.zip"
+    method="GET" name="/101/images/slider_car.png"
+    path="/101/images/slider_car.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/bedeb678-9440-4c57-bbb4-bf244b995642.zip"
     recordedResponseCode="200" responseSize="0"
     serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
-    uid="7f9fddda-445a-4888-9152-01e53e0d7a46" useKeepAlive="false">
-    <requestContentFileDescription>recorded-requests/req_54903be2-88ec-442f-995a-8d9cfb05a78c.txt</requestContentFileDescription>
+    uid="44bd5afd-e95a-442a-b25a-bb2377f1d445" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_c92cf1fc-5d19-4d16-b15a-ef07acf251c6.txt</requestContentFileDescription>
     <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
     <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
     <header name="Accept-Language" value="en-US,en;q=0.9"/>
@@ -36,13 +35,13 @@
     <header name="Sec-Fetch-Site" value="same-origin"/>
     <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
     <responseHeaders>HTTP/1.1 200 OK&#xd;
-Date: Wed, 03 Dec 2025 14:24:47 GMT&#xd;
-Content-Type: image/x-icon&#xd;
-Content-Length: 1150&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 1313733&#xd;
 Connection: keep-alive&#xd;
 Server: nginx/1.28.0&#xd;
 Accept-Ranges: bytes&#xd;
-ETag: "65d350ce-47e"&#xd;
+ETag: "65d350ce-140bc5"&#xd;
 Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
     <record-html-infos extractorRegExp="false" htmlType="0"/>
 </http-action>

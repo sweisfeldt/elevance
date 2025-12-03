@@ -1,25 +1,26 @@
 <http-page executeResourcesDynamically="false"
-    forceEncodingForDynamicResources="false" name="/mapi/emsmdb/_13"
+    forceEncodingForDynamicResources="false"
+    name="/v1/pages/ChVDaHJvbWUvMTQyLjAuNzQ0NC4xNzcSGQnKAq-VKRv9yRIFDaFV2u4hTbByrEwFxyMYt6nKAQ=="
     playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/0275e730-fd1e-4e67-b8d8-dfe16bfd5f45.zip"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/929791f9-afbd-4f4b-ba55-e73d8b382e28.zip"
     slaProfileEnabled="false" thinkTime="0"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="0275e730-fd1e-4e67-b8d8-dfe16bfd5f45">
-    <embedded-action>e16127f8-2446-4b63-af22-d2915c7a83dc</embedded-action>
-    <screenshotFileDescription>recorded-screenshots/sc_e9c02367-2cc7-4d04-83d6-a3bffa375b84.jpg</screenshotFileDescription>
+    thinkTimeRangeStart="" uid="929791f9-afbd-4f4b-ba55-e73d8b382e28">
+    <embedded-action>42608f58-b2b1-4892-a8ca-30308ff5390c</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_6d730890-c9bb-4396-8f70-7881735dc4fa.jpg</screenshotFileDescription>
 </http-page>
 <http-action actionType="1" contentType="image/png"
     extractorInjectPathPolicy="2" extractorPathPolicy="1"
     followRedirects="false" generatedByClient="false"
     linkExtractorSeveralMatchOccurrence="1"
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
-    method="GET" name="/101/images/slider_car.png"
-    path="/101/images/slider_car.png" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/0275e730-fd1e-4e67-b8d8-dfe16bfd5f45.zip"
+    method="GET" name="/101/images/slider_bike.png"
+    path="/101/images/slider_bike.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/929791f9-afbd-4f4b-ba55-e73d8b382e28.zip"
     recordedResponseCode="200" responseSize="0"
     serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
-    uid="e16127f8-2446-4b63-af22-d2915c7a83dc" useKeepAlive="false">
-    <requestContentFileDescription>recorded-requests/req_c92cf1fc-5d19-4d16-b15a-ef07acf251c6.txt</requestContentFileDescription>
+    uid="42608f58-b2b1-4892-a8ca-30308ff5390c" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_67275c21-eb28-49b8-bd88-503d260cf8ab.txt</requestContentFileDescription>
     <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
     <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
     <header name="Accept-Language" value="en-US,en;q=0.9"/>
@@ -37,11 +38,11 @@
     <responseHeaders>HTTP/1.1 200 OK&#xd;
 Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
 Content-Type: image/png&#xd;
-Content-Length: 1313733&#xd;
+Content-Length: 1346806&#xd;
 Connection: keep-alive&#xd;
 Server: nginx/1.28.0&#xd;
 Accept-Ranges: bytes&#xd;
-ETag: "65d350ce-140bc5"&#xd;
+ETag: "65d350ce-148cf6"&#xd;
 Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
     <record-html-infos extractorRegExp="false" htmlType="0"/>
 </http-action>

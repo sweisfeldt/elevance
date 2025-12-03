@@ -1,12 +1,12 @@
 <http-page executeResourcesDynamically="false"
     forceEncodingForDynamicResources="false"
     name="/101/images/slider_truck.png" playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/ad8b6089-630f-4561-b3f6-fa9f5af81193.zip"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/83e0b1cc-dcf0-438d-99b0-0f597b5c24e4.zip"
     slaProfileEnabled="false" thinkTime="0"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="ad8b6089-630f-4561-b3f6-fa9f5af81193">
-    <embedded-action>1eb91765-6d20-4800-9f4b-f39411b78bbb</embedded-action>
-    <embedded-action>f78d4242-0885-4b7c-9a07-9072ed2b212c</embedded-action>
+    thinkTimeRangeStart="" uid="83e0b1cc-dcf0-438d-99b0-0f597b5c24e4">
+    <embedded-action>c991844f-5c59-446a-97c9-4f2d2ba44823</embedded-action>
+    <embedded-action>37e6dd84-4da6-48b3-8f9a-f1ac7cc34060</embedded-action>
     <screenshotFileDescription>recorded-screenshots/sc_7191da22-7808-4882-a516-5048b12c27de.jpg</screenshotFileDescription>
 </http-page>
 <http-action actionType="1" contentType="image/png"
@@ -16,10 +16,10 @@
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/101/images/slider_truck.png"
     path="/101/images/slider_truck.png" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/ad8b6089-630f-4561-b3f6-fa9f5af81193.zip"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/83e0b1cc-dcf0-438d-99b0-0f597b5c24e4.zip"
     recordedResponseCode="200" responseSize="0"
     serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
-    uid="1eb91765-6d20-4800-9f4b-f39411b78bbb" useKeepAlive="false">
+    uid="c991844f-5c59-446a-97c9-4f2d2ba44823" useKeepAlive="false">
     <requestContentFileDescription>recorded-requests/req_9280001a-6dfa-4db3-b636-9b7e6e96c774.txt</requestContentFileDescription>
     <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
     <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
@@ -53,10 +53,10 @@ Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/101/images/slider_camper.jpg"
     path="/101/images/slider_camper.jpg" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/ad8b6089-630f-4561-b3f6-fa9f5af81193.zip"
+    recordedArtifactZipFileName="team/vus/@user@path2/%resources%/recorded-artifacts/83e0b1cc-dcf0-438d-99b0-0f597b5c24e4.zip"
     recordedResponseCode="200" responseSize="0"
     serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
-    uid="f78d4242-0885-4b7c-9a07-9072ed2b212c" useKeepAlive="false">
+    uid="37e6dd84-4da6-48b3-8f9a-f1ac7cc34060" useKeepAlive="false">
     <requestContentFileDescription>recorded-requests/req_bc743417-3280-4993-b7bf-81e112ddac42.txt</requestContentFileDescription>
     <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
     <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>

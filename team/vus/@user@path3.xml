@@ -12,6 +12,7 @@
         slaProfileEnabled="false" weightsEnabled="false">
         <description>Elements repeated until the Virtual User stops.</description>
         <weighted-embedded-action uid="d478e2b5-07d4-4677-b5f2-70476c982b8c"/>
+        <weighted-embedded-action uid="f44e5020-1317-4b17-bc4a-677350d47d38"/>
         <weighted-embedded-action uid="2c2a0371-5608-4a1b-92a6-761c5d8fe6e4"/>
         <weighted-embedded-action uid="7f32e111-9b17-4670-a3f5-c7fa7958c8d9"/>
         <weighted-embedded-action uid="94bb7447-175f-45e9-99f7-3ccea68c4dd7"/>

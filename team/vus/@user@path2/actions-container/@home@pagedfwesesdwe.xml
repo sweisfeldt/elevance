@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="HomePagedfwesesdwe" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="7453bddc-d035-40c6-9ac3-f36407c458c8" weightsEnabled="false">
+    <weighted-embedded-action uid="1f6afa17-139e-4900-8f11-eb4cdc1b80dd"/>
+    <weighted-embedded-action uid="bedeb678-9440-4c57-bbb4-bf244b995642"/>
+    <weighted-embedded-action uid="929791f9-afbd-4f4b-ba55-e73d8b382e28"/>
+    <weighted-embedded-action uid="83e0b1cc-dcf0-438d-99b0-0f597b5c24e4"/>
+    <weighted-embedded-action uid="03d24d60-8bcf-4584-a6dc-ca756c119117"/>
+</basic-logical-action-container>

@@ -11,7 +11,7 @@
         pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
         slaProfileEnabled="false" weightsEnabled="false">
         <description>Elements repeated until the Virtual User stops.</description>
-        <weighted-embedded-action uid="a5376c09-7123-4c5f-afdc-cd508f4dfff4"/>
+        <weighted-embedded-action uid="7453bddc-d035-40c6-9ac3-f36407c458c8"/>
         <weighted-embedded-action uid="9b66585a-7573-47a1-851d-4b5735b62511"/>
     </actions-container>
     <end-container element-number="1" execution-type="0" pacingEnd="0"
