@@ -1,0 +1,15 @@
+GET https://support-hub.tricentis.com:443/amb HTTP/1.1
+Host: support-hub.tricentis.com
+Connection: Upgrade
+Pragma: no-cache
+Cache-Control: no-cache
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+Upgrade: websocket
+Origin: https://support-hub.tricentis.com
+Sec-WebSocket-Version: 13
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&version=202401.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|; glide_user_route=glide.f9283e4a269473151cc5a93ef56692a6; BIGipServerpool_tricentiscsm=c74feb45954533be7658dee443962867; JSESSIONID=ECCB06C051CA97286A77F468A59D1022; glide_node_id_for_js=51f4377e0e6f594e01f9bd82de98d623f6996806e6238dcb615064f27b5bc0ac; _ga=GA1.2.419884989.1758118592; _gid=GA1.2.1335290660.1764771900; _gat=1; _ga_4GZTBFVFZ1=GS2.2.s1764771900$o2$g0$t1764771900$j60$l0$h0
+Sec-WebSocket-Key: EcwE0HLj1cTmpJFDQQ5kXg==
+Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits
+

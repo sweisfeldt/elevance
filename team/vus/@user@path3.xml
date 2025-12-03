@@ -1,0 +1,33 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="UserPath3">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="d478e2b5-07d4-4677-b5f2-70476c982b8c"/>
+        <weighted-embedded-action uid="2c2a0371-5608-4a1b-92a6-761c5d8fe6e4"/>
+        <weighted-embedded-action uid="7f32e111-9b17-4670-a3f5-c7fa7958c8d9"/>
+        <weighted-embedded-action uid="94bb7447-175f-45e9-99f7-3ccea68c4dd7"/>
+        <weighted-embedded-action uid="fb012476-10d0-4f96-a811-c30adf71c08e"/>
+        <weighted-embedded-action uid="8f917c97-1d2c-43db-9ed6-44bf69c7d591"/>
+        <weighted-embedded-action uid="c4055531-0b57-4942-8ada-417e1a13fcdb"/>
+        <weighted-embedded-action uid="d1dbe14e-da4d-49ed-b37c-4c4dc88aed8f"/>
+        <weighted-embedded-action uid="aee059bf-14f0-4046-a243-ca6b5748a699"/>
+        <weighted-embedded-action uid="d3ddf78d-2ea0-472a-b0b3-1122df4cb23c"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>

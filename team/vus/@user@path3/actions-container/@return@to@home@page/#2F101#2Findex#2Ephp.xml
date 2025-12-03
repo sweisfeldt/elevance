@@ -1,0 +1,49 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/101/index.php"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/5ed51265-88f7-4f4b-84c1-5cf96c9e2aae.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="5ed51265-88f7-4f4b-84c1-5cf96c9e2aae">
+    <embedded-action>ae737058-915d-4988-81bb-62f0919e0418</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_55242546-c7f9-45cb-99e1-f5de08654c1e.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/index.php" path="/101/index.php"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/5ed51265-88f7-4f4b-84c1-5cf96c9e2aae.zip"
+    recordedResponseCode="200" responseSize="14034"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="ae737058-915d-4988-81bb-62f0919e0418" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_e10e9779-87ab-4da2-9e1c-2e33f63dad5f.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_e10e9779-87ab-4da2-9e1c-2e33f63dad5f.txt</requestContentFileDescription>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="selectedvehicle=Truck; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|; _ga=GA1.2.419884989.1758118592; _gid=GA1.2.1335290660.1764771900; _gat=1; _ga_4GZTBFVFZ1=GS2.2.s1764771900$o2$g0$t1764771900$j60$l0$h0"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/app.php"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="document"/>
+    <header name="Sec-Fetch-Mode" value="navigate"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Fetch-User" value="?1"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:25:36 GMT&#xd;
+Content-Type: text/html; charset=UTF-8&#xd;
+Transfer-Encoding: chunked&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Content-Encoding: gzip&#xd;
+X-Powered-By: PHP/8.2.29</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="HomePage" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="74eb4ab3-ac59-4da3-81b6-3c9d96e2af77" weightsEnabled="false">
+    <weighted-embedded-action uid="9e0dd77b-2eb1-4116-8a33-b4ca9fe17709"/>
+    <weighted-embedded-action uid="9c3016c2-0954-415a-b67e-d1a41123ab19"/>
+    <weighted-embedded-action uid="ded17622-55d5-45e0-bb2c-e8dd4e7c1815"/>
+    <weighted-embedded-action uid="6d53dbf1-f9ca-414a-b478-0f655e7c41a6"/>
+    <weighted-embedded-action uid="649e52bd-cd05-4ed0-a641-780f4b549a3c"/>
+</basic-logical-action-container>

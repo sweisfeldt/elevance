@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ReturnToHomePage" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="d3ddf78d-2ea0-472a-b0b3-1122df4cb23c" weightsEnabled="false">
+    <weighted-embedded-action uid="5ed51265-88f7-4f4b-84c1-5cf96c9e2aae"/>
+</basic-logical-action-container>

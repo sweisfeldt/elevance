@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="GetAQuote" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="640c5d45-4bcd-4032-89ec-cf33f3bc2869" weightsEnabled="false">
+    <weighted-embedded-action uid="86d89ba3-6dcf-44dd-99ff-9a0175273e6d"/>
+    <weighted-embedded-action uid="e8c3493f-113b-4a80-baa7-28b8a829602b"/>
+</basic-logical-action-container>

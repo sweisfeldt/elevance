@@ -1,0 +1,852 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/101/"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="d478e2b5-07d4-4677-b5f2-70476c982b8c">
+    <embedded-action>b032893b-5b08-4f1a-8435-10241359a8cc</embedded-action>
+    <embedded-action>c5118f89-4645-452b-8c3b-73592d7440f1</embedded-action>
+    <embedded-action>7854a1f2-524a-4873-b2cc-2fde5c878839</embedded-action>
+    <embedded-action>842180b4-cb5c-4f0c-aa56-c3e3485afa6a</embedded-action>
+    <embedded-action>c2eb83ce-6701-46a9-8030-b714e3c9d7c3</embedded-action>
+    <embedded-action>6ffc2bee-2c54-4024-863e-b200194cb4cd</embedded-action>
+    <embedded-action>16c94305-199b-433b-b2f1-71dc7e1baac3</embedded-action>
+    <embedded-action>9e62967b-c82e-4864-be70-20bdefadec05</embedded-action>
+    <embedded-action>54835357-5b76-4da5-8d26-e6abc36a771d</embedded-action>
+    <embedded-action>bc187aef-e5ec-46ba-84ea-746b261fd27e</embedded-action>
+    <embedded-action>669a0d2e-d80b-48d2-ae42-785a013517b6</embedded-action>
+    <embedded-action>11566994-713c-4f9a-9f67-931e8b00713f</embedded-action>
+    <embedded-action>c1ef5c0f-e6ee-411f-9318-0e9cb301cb5c</embedded-action>
+    <embedded-action>cc45473d-d136-4968-b986-74ac4eab69dc</embedded-action>
+    <embedded-action>49c5a82d-cc60-4de1-985a-6149f0f840ff</embedded-action>
+    <embedded-action>4dc3dd61-1a8b-4a50-93f3-680cd8f31e64</embedded-action>
+    <embedded-action>f719da30-993b-4cef-872e-c1260980edcf</embedded-action>
+    <embedded-action>a9c2b7cf-201a-4cdc-af12-036a2955c69b</embedded-action>
+    <embedded-action>bfdbf7d5-fdde-40e2-b37a-83b383252771</embedded-action>
+    <embedded-action>dec56fb0-9c17-4489-809e-c7a1cec89eeb</embedded-action>
+    <embedded-action>5662dda8-b59f-4650-8455-a44f7d3ad284</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_c495594f-86e1-42b6-80b7-285aac465b95.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/" path="/101/" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="14034"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="b032893b-5b08-4f1a-8435-10241359a8cc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_974e976f-156d-4f0f-b545-9daee77b1ee1.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_974e976f-156d-4f0f-b545-9daee77b1ee1.txt</requestContentFileDescription>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="document"/>
+    <header name="Sec-Fetch-Mode" value="navigate"/>
+    <header name="Sec-Fetch-Site" value="none"/>
+    <header name="Sec-Fetch-User" value="?1"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: text/html; charset=UTF-8&#xd;
+Transfer-Encoding: chunked&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Content-Encoding: gzip&#xd;
+X-Powered-By: PHP/8.2.29</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="text/css"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/fonts/awesome/font-awesome.min.css"
+    path="/101/layout/fonts/awesome/font-awesome.min.css" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="27412"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="c5118f89-4645-452b-8c3b-73592d7440f1" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d8a1392f-2fd0-451f-8951-bdf2f865b8c9.css</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d8a1392f-2fd0-451f-8951-bdf2f865b8c9.txt</requestContentFileDescription>
+    <header name="Accept" value="text/css,*/*;q=0.1"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="style"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: text/css&#xd;
+Content-Length: 27412&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-6b14"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="text/css"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/fonts/lineo/style.css"
+    path="/101/layout/fonts/lineo/style.css" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="11945"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="7854a1f2-524a-4873-b2cc-2fde5c878839" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_52d5eeea-7f87-4e07-b722-bd7adc7fdc2e.css</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_52d5eeea-7f87-4e07-b722-bd7adc7fdc2e.txt</requestContentFileDescription>
+    <header name="Accept" value="text/css,*/*;q=0.1"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="style"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: text/css&#xd;
+Content-Length: 11945&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-2ea9"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="text/css"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/css/style.css"
+    path="/101/layout/css/style.css" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="45792"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="842180b4-cb5c-4f0c-aa56-c3e3485afa6a" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_98d7d983-0213-428d-9530-bc3752301359.css</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_98d7d983-0213-428d-9530-bc3752301359.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="v3"
+        recordRawValue="" separator="" value="" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/css,*/*;q=0.1"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="style"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: text/css&#xd;
+Content-Length: 45792&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-b2e0"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/jquery/jquery-1.12.0.min.js"
+    path="/101/jquery/jquery-1.12.0.min.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200"
+    refererUid="b032893b-5b08-4f1a-8435-10241359a8cc"
+    responseSize="97545" serverUid="sampleapp.tricentis.com"
+    slaProfileEnabled="false" uid="c2eb83ce-6701-46a9-8030-b714e3c9d7c3" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3efb6ab9-a33d-4296-8049-3420267de9f6</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3efb6ab9-a33d-4296-8049-3420267de9f6.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="script"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/javascript&#xd;
+Content-Length: 97545&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-17d09"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorContent="" extractorOccurence="1"
+        extractorRegExp="false" htmlType="1"/>
+</http-action>
+<http-action actionType="1" contentType="application/octet-stream"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/fonts/open_sans/OpenSans-Regular.ttf"
+    path="/101/layout/fonts/open_sans/OpenSans-Regular.ttf" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="6ffc2bee-2c54-4024-863e-b200194cb4cd" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_1e45d6d5-a955-49a5-914a-635754886aa2.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Origin" value="https://sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/layout/css/style.css?v3"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="font"/>
+    <header name="Sec-Fetch-Mode" value="cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/octet-stream&#xd;
+Content-Length: 217360&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-35110"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/octet-stream"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/fonts/open_sans/OpenSans-Light.ttf"
+    path="/101/layout/fonts/open_sans/OpenSans-Light.ttf" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="16c94305-199b-433b-b2f1-71dc7e1baac3" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_f24fb15f-e430-4534-b2a6-3b936377969a.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Origin" value="https://sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/layout/css/style.css?v3"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="font"/>
+    <header name="Sec-Fetch-Mode" value="cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/octet-stream&#xd;
+Content-Length: 222412&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-364cc"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="font/woff2"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/101/layout/fonts/awesome/fontawesome-webfont.woff2"
+    path="/101/layout/fonts/awesome/fontawesome-webfont.woff2"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="9e62967b-c82e-4864-be70-20bdefadec05" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_d75ac3c4-bc98-4229-ba01-179c252fa3dc.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="v"
+        recordRawValue="4.5.0" separator="=" value="4.5.0" valueMode="USE_VALUE"/>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Origin" value="https://sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/layout/fonts/awesome/font-awesome.min.css"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="font"/>
+    <header name="Sec-Fetch-Mode" value="cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: font/woff2&#xd;
+Content-Length: 66624&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-10440"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/logo.png" path="/101/images/logo.png"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="54835357-5b76-4da5-8d26-e6abc36a771d" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_5aa0f820-1940-4ef6-a50b-1922dd96f45c.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 5182&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-143e"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/app_icon_24.png"
+    path="/101/images/app_icon_24.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="bc187aef-e5ec-46ba-84ea-746b261fd27e" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_08aa7331-9d62-40ba-ba2b-b4cbdd369c13.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 1509&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-5e5"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/app_icon_car.png"
+    path="/101/images/app_icon_car.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="669a0d2e-d80b-48d2-ae42-785a013517b6" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_adc1462d-12b1-4427-9f4d-526c04d2c1b5.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 1285&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-505"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/app_icon_relax.png"
+    path="/101/images/app_icon_relax.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="11566994-713c-4f9a-9f67-931e8b00713f" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_e959feee-03e8-4560-af62-964b742f5685.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 1157&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-485"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/app_icon_people.png"
+    path="/101/images/app_icon_people.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="c1ef5c0f-e6ee-411f-9318-0e9cb301cb5c" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_96d2d64e-b305-4b93-ac1b-a9cafeea1c8e.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 1524&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-5f4"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/jquery/jquery-flexslider-2.2.2.min.js"
+    path="/101/jquery/jquery-flexslider-2.2.2.min.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200"
+    refererUid="b032893b-5b08-4f1a-8435-10241359a8cc"
+    responseSize="237473" serverUid="sampleapp.tricentis.com"
+    slaProfileEnabled="false" uid="cc45473d-d136-4968-b986-74ac4eab69dc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_0ee738a7-5e73-433d-b3c4-d9c8410121a2</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_0ee738a7-5e73-433d-b3c4-d9c8410121a2.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="script"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/javascript&#xd;
+Content-Length: 237473&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-39fa1"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorContent="" extractorOccurence="2"
+        extractorRegExp="false" htmlType="1"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/layout/js/app.js"
+    path="/101/layout/js/app.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200"
+    refererUid="b032893b-5b08-4f1a-8435-10241359a8cc"
+    responseSize="1160" serverUid="sampleapp.tricentis.com"
+    slaProfileEnabled="false" uid="49c5a82d-cc60-4de1-985a-6149f0f840ff" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_11e3831d-71bd-4d92-be3c-8ee51d2b48ae</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_11e3831d-71bd-4d92-be3c-8ee51d2b48ae.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="script"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/javascript&#xd;
+Content-Length: 1160&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-488"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorContent="" extractorOccurence="3"
+        extractorRegExp="false" htmlType="1"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/cookies/jquery.cookie.js"
+    path="/101/cookies/jquery.cookie.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200"
+    refererUid="b032893b-5b08-4f1a-8435-10241359a8cc"
+    responseSize="3140" serverUid="sampleapp.tricentis.com"
+    slaProfileEnabled="false" uid="4dc3dd61-1a8b-4a50-93f3-680cd8f31e64" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_700310e9-e858-4b39-823a-ad250abb6665</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_700310e9-e858-4b39-823a-ad250abb6665.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="script"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:44 GMT&#xd;
+Content-Type: application/javascript&#xd;
+Content-Length: 3140&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-c44"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorContent="" extractorOccurence="4"
+        extractorRegExp="false" htmlType="1"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/navigation/navigation.js"
+    path="/101/navigation/navigation.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200"
+    refererUid="b032893b-5b08-4f1a-8435-10241359a8cc" responseSize="277"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="f719da30-993b-4cef-872e-c1260980edcf" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2ef62f7f-a490-4e99-b127-9bd467eda164</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2ef62f7f-a490-4e99-b127-9bd467eda164.txt</requestContentFileDescription>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="script"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: application/javascript&#xd;
+Content-Length: 277&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-115"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorContent="" extractorOccurence="5"
+        extractorRegExp="false" htmlType="1"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/photo_car.png"
+    path="/101/images/photo_car.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="a9c2b7cf-201a-4cdc-af12-036a2955c69b" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_37c60468-1d1c-49b6-ba33-66e16e1db42d.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 216157&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-34c5d"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/photo_camper.png"
+    path="/101/images/photo_camper.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="bfdbf7d5-fdde-40e2-b37a-83b383252771" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_1694f75b-a94c-4870-af99-a799047ee8aa.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 27319&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-6ab7"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/photo_truck.png"
+    path="/101/images/photo_truck.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="dec56fb0-9c17-4489-809e-c7a1cec89eeb" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_6a33e4ae-7aea-4740-ad12-9fca8ffca209.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 119060&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-1d114"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/101/images/photo_bike.png"
+    path="/101/images/photo_bike.png" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path3/%resources%/recorded-artifacts/d478e2b5-07d4-4677-b5f2-70476c982b8c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sampleapp.tricentis.com" slaProfileEnabled="false"
+    uid="5662dda8-b59f-4650-8455-a44f7d3ad284" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_e85b1d3c-1814-4a3a-85b5-47c740da3d94.txt</requestContentFileDescription>
+    <header name="Accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Cookie" value="_ga_4GZTBFVFZ1=GS2.2.s1758118594$o1$g0$t1758118594$j60$l0$h0; optimizelyEndUserId=oeu1758809935601r0.20181881169554405; _mkto_trk=id:070-PYT-570&amp;token:_mch-tricentis.com-1d1eb51ba7e48fb41c35a8a814b5c33d; _gcl_au=1.1.1303917348.1758809936; _ga=GA1.1.419884989.1758118592; optimizelySession=1758809936549; OptanonConsent=isGpcEnabled=0&amp;datestamp=Thu+Sep+25+2025+10%3A18%3A57+GMT-0400+(Eastern+Daylight+Time)&amp;version=202401.1.0&amp;browserGpcFlag=0&amp;isIABGlobal=false&amp;hosts=&amp;landingPath=https%3A%2F%2Fwww.tricentis.com%2Fteam&amp;groups=C0001%3A1%2CC0002%3A1%2CC0004%3A1%2CC0003%3A1%2CC0005%3A1; _biz_uid=038241431d8c4b01a87adb2559aa2864; _biz_pendingA=%5B%5D; _biz_nA=4; _fbp=fb.1.1758809939460.44572097693130140; _biz_ABTestA=%5B2053729030%2C-1843565310%5D; _biz_flagsA=%7B%22Version%22%3A1%2C%22Mkto%22%3A%221%22%2C%22XDomain%22%3A%221%22%2C%22ViewThrough%22%3A%221%22%7D; _ga_489D1QT6C1=GS2.1.s1758809935$o1$g1$t1758809941$j54$l0$h0; mf_user=9b390ffd36f3291ead737110b998a86c|"/>
+    <header name="Host" value="sampleapp.tricentis.com"/>
+    <header name="Referer" value="https://sampleapp.tricentis.com/101/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="image"/>
+    <header name="Sec-Fetch-Mode" value="no-cors"/>
+    <header name="Sec-Fetch-Site" value="same-origin"/>
+    <header name="Sec-Purpose" value="prefetch;prerender"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Wed, 03 Dec 2025 14:24:45 GMT&#xd;
+Content-Type: image/png&#xd;
+Content-Length: 99538&#xd;
+Connection: keep-alive&#xd;
+Server: nginx/1.28.0&#xd;
+Accept-Ranges: bytes&#xd;
+ETag: "65d350ce-184d2"&#xd;
+Last-Modified: Mon, 19 Feb 2024 12:59:58 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
